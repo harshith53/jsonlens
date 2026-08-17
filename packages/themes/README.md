@@ -1,6 +1,6 @@
 # @jsonlens/themes
 
-CSS-variable theme token sets for [JSONLens](https://github.com/jsonlens/jsonlens). Built-in themes:
+CSS-variable theme token sets for [JSONLens](https://github.com/harshith53/jsonlens). Built-in themes:
 **github**, **dracula**, **nord**, **tokyo-night**.
 
 ```bash

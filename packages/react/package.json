@@ -44,13 +44,13 @@
   },
   "license": "MIT",
   "author": "JSONLens contributors",
-  "homepage": "https://github.com/jsonlens/jsonlens#readme",
+  "homepage": "https://github.com/harshith53/jsonlens#readme",
   "bugs": {
-    "url": "https://github.com/jsonlens/jsonlens/issues"
+    "url": "https://github.com/harshith53/jsonlens/issues"
   },
   "repository": {
     "type": "git",
-    "url": "git+https://github.com/jsonlens/jsonlens.git",
+    "url": "git+https://github.com/harshith53/jsonlens.git",
     "directory": "packages/react"
   },
   "publishConfig": {

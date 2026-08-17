@@ -4,6 +4,15 @@
   "private": true,
   "type": "module",
   "description": "Developer-first JSON inspection platform",
+  "license": "MIT",
+  "homepage": "https://github.com/harshith53/jsonlens#readme",
+  "bugs": {
+    "url": "https://github.com/harshith53/jsonlens/issues"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/harshith53/jsonlens.git"
+  },
   "packageManager": "pnpm@10.12.1",
   "engines": {
     "node": ">=20"

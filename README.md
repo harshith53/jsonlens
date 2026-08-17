@@ -171,7 +171,7 @@ An interactive props-panel playground (Next.js) ships in the repo — every prop
 generated code and an editable JSON view.
 
 ```bash
-git clone <repo> && cd jsonlens
+git clone https://github.com/harshith53/jsonlens.git && cd jsonlens
 pnpm install
 cd apps/playground && pnpm dev     # → http://localhost:3100
 ```

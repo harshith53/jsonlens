@@ -1,6 +1,6 @@
 # @jsonlens/core
 
-The **framework-free** engine behind [JSONLens](https://github.com/jsonlens/jsonlens). Zero React, zero
+The **framework-free** engine behind [JSONLens](https://github.com/harshith53/jsonlens). Zero React, zero
 DOM — pure TypeScript. Use it directly, or via a framework adapter like `@jsonlens/react`.
 
 ```bash

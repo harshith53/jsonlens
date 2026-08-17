@@ -18,7 +18,7 @@ import { JsonLens } from "@jsonlens/react";
 - 🎨 4 built-in themes + full CSS-variable theming
 - 🧩 Powered by the framework-free `@jsonlens/core` engine
 
-**Full prop reference and docs:** https://github.com/jsonlens/jsonlens
+**Full prop reference and docs:** https://github.com/harshith53/jsonlens
 
 ## License
 
