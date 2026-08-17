@@ -1,0 +1,12 @@
+node_modules/
+dist/
+.turbo/
+coverage/
+*.log
+.DS_Store
+.next/
+out/
+*.tsbuildinfo
+
+# internal docs — not published
+docs/
