@@ -4,7 +4,7 @@
  * MUST stay free of React/DOM imports (enforced by the eslint rule).
  * Public entry: re-exports the v1 engine modules.
  */
-export const CORE_VERSION = "0.0.0" as const;
+export const CORE_VERSION = "0.1.0" as const;
 
 export type {
   JsonType,

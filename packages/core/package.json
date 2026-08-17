@@ -1,6 +1,6 @@
 {
   "name": "@jsonlens/core",
-  "version": "0.0.0",
+  "version": "0.1.0",
   "description": "Framework-free JSON inspection engine (parser, tree, flatten, virtual, search)",
   "type": "module",
   "sideEffects": false,
@@ -28,5 +28,31 @@
   "dependencies": {
     "@jsonlens/utils": "workspace:*"
   },
-  "license": "MIT"
+  "license": "MIT",
+  "author": "JSONLens contributors",
+  "homepage": "https://github.com/jsonlens/jsonlens#readme",
+  "bugs": {
+    "url": "https://github.com/jsonlens/jsonlens/issues"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/jsonlens/jsonlens.git",
+    "directory": "packages/core"
+  },
+  "publishConfig": {
+    "access": "public"
+  },
+  "engines": {
+    "node": ">=18"
+  },
+  "keywords": [
+    "json",
+    "json-viewer",
+    "json-tree",
+    "parser",
+    "virtualization",
+    "headless",
+    "jsonpath",
+    "typescript"
+  ]
 }

@@ -1,6 +1,6 @@
 {
   "name": "@jsonlens/themes",
-  "version": "0.0.0",
+  "version": "0.1.0",
   "description": "CSS-variable theme tokens for JSONLens",
   "type": "module",
   "sideEffects": false,
@@ -25,5 +25,27 @@
     "lint": "eslint src",
     "clean": "rm -rf dist .turbo"
   },
-  "license": "MIT"
+  "license": "MIT",
+  "author": "JSONLens contributors",
+  "homepage": "https://github.com/jsonlens/jsonlens#readme",
+  "bugs": {
+    "url": "https://github.com/jsonlens/jsonlens/issues"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/jsonlens/jsonlens.git",
+    "directory": "packages/themes"
+  },
+  "publishConfig": {
+    "access": "public"
+  },
+  "engines": {
+    "node": ">=18"
+  },
+  "keywords": [
+    "json",
+    "jsonlens",
+    "theme",
+    "css-variables"
+  ]
 }

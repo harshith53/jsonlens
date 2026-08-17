@@ -1,5 +1,11 @@
 import { type CSSProperties, useEffect, useMemo, useState } from "react";
-import { type JsonNode, type LensController, type ParsedDocument, createLens, load } from "@jsonlens/core";
+import {
+  type JsonNode,
+  type LensController,
+  type ParsedDocument,
+  createLens,
+  load,
+} from "@jsonlens/core";
 import { getTheme } from "@jsonlens/themes";
 import { LensContext } from "./context.js";
 import { type IconStyle, DEFAULT_RENDER_CONFIG, RenderConfigContext } from "./config.js";
@@ -95,15 +101,17 @@ export function JsonLens(props: JsonLensProps) {
     setParseError(null);
     setController(null);
     setDoc(null);
-    void load(data, { sortKeys }).then((doc) => {
-      if (!alive) return;
-      setDoc(doc);
-    }).catch((error: unknown) => {
-      if (!alive) return;
-      const err = error instanceof Error ? error : new Error(String(error));
-      setParseError(err.message);
-      onError?.(err);
-    });
+    void load(data, { sortKeys })
+      .then((doc) => {
+        if (!alive) return;
+        setDoc(doc);
+      })
+      .catch((error: unknown) => {
+        if (!alive) return;
+        const err = error instanceof Error ? error : new Error(String(error));
+        setParseError(err.message);
+        onError?.(err);
+      });
     return () => {
       alive = false;
     };
@@ -178,7 +186,9 @@ export function JsonLens(props: JsonLensProps) {
   if (parseError) {
     return (
       <div data-jsonlens-error className={className} style={rootStyle}>
-        <div style={{ padding: 12, color: "var(--jsonlens-danger, #c62828)", fontFamily: "monospace" }}>
+        <div
+          style={{ padding: 12, color: "var(--jsonlens-danger, #c62828)", fontFamily: "monospace" }}
+        >
           Failed to parse JSON: {parseError}
         </div>
       </div>

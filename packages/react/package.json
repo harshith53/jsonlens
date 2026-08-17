@@ -1,6 +1,6 @@
 {
   "name": "@jsonlens/react",
-  "version": "0.0.0",
+  "version": "0.1.0",
   "description": "React adapter and components for JSONLens",
   "type": "module",
   "sideEffects": false,
@@ -42,5 +42,31 @@
     "react": "^19.0.0",
     "react-dom": "^19.0.0"
   },
-  "license": "MIT"
+  "license": "MIT",
+  "author": "JSONLens contributors",
+  "homepage": "https://github.com/jsonlens/jsonlens#readme",
+  "bugs": {
+    "url": "https://github.com/jsonlens/jsonlens/issues"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/jsonlens/jsonlens.git",
+    "directory": "packages/react"
+  },
+  "publishConfig": {
+    "access": "public"
+  },
+  "engines": {
+    "node": ">=18"
+  },
+  "keywords": [
+    "json",
+    "json-viewer",
+    "react",
+    "react-component",
+    "json-tree",
+    "virtualized",
+    "jsonpath",
+    "inspector"
+  ]
 }
