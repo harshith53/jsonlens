@@ -1,6 +1,6 @@
 {
   "name": "@jsonlens/core",
-  "version": "0.1.0",
+  "version": "1.0.0",
   "description": "Framework-free JSON inspection engine (parser, tree, flatten, virtual, search)",
   "type": "module",
   "sideEffects": false,
